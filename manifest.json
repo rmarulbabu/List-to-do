@@ -1,0 +1,9 @@
+{
+  "name": "Modular To-Do App",
+  "short_name": "To-Do",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff8a00",
+  "icons": [{ "src": "iconlion.png", "sizes": "any", "type": "image/png" }]
+}

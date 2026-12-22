@@ -116,7 +116,7 @@
     });
 
     updateVisualStates();
-    requestAnimationFrame(() => lucide.createIcons());
+    requestAnimationFrame(() => window.lucide && lucide.createIcons());
 
     // ⭐ Edit success flash (after render)
     if (mode === "edit" && editIndex !== -1) {
